@@ -193,3 +193,24 @@ Add clearfix as a class to any element containing an element that is taller than
     clear: both;
     display: table;
   }
+
+
+/* inline emoji styling 
+heavily referenced from renkotsuban > https://renkotsuban.com/posts/2026-07-13-The-Weekly-Measure-2026-W29.html */
+.emoji-span {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    line-height: 1.6em;
+    vertical-align: middle;
+}
+.emoji-img {
+    display: block;
+    position: relative;
+    height: 1.5em;
+    width: auto;
+    margin: 0 .05em 0 .1em;
+    outline: none;
+    border-radius: 0px;
+}

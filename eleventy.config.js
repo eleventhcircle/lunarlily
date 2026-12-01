@@ -29,6 +29,13 @@ module.exports = function (eleventyConfig) {
         return result;
     });
 
+    // emoji shortcode (heavily referenced from renkotsuban > https://renkotsuban.com/posts/2026-07-13-The-Weekly-Measure-2026-W29.html)
+    eleventyConfig.addShortcode(
+        "emoji",
+        (file) =>
+            `<span aria-hidden="true" class="emoji-span" role="image"><img src="/graphics/emoji/bunhd_${file}.png" alt="emoji: bunhd_${file}" class="emoji-img"></span>`
+    );
+
     return {
         dir: {
             input: "src",
