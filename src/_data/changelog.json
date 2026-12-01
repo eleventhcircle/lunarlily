@@ -1,5 +1,16 @@
 [
     {
+        "title": "Get bunnied <span aria-hidden=\"true\" class=\"emoji-span\" role=\"image\"><img src=\"/graphics/emoji/bunhd_bun.png\" alt=\"emoji: bunhd_bun\" class=\"emoji-img\"></span>",
+        "date": "2026-11-30T18:00:00-07:00",
+        "link": "https://lunarlily.neocities.org/",
+        "id": "https://lunarlily.neocities.org/feed/261130/",
+        "summary": "<p>Sneaking in a last-minute update for November! lunarlily now with 200% more bunny <span aria-hidden=\"true\" class=\"emoji-span\" role=\"image\"><img src=\"/graphics/emoji/bunhd_happy_hop.png\" alt=\"emoji: bunhd_happy_hop\" class=\"emoji-img\"></span></p>",
+        "fulldesc": "<p></p><ul class=\"listnopad\"><em><strong>New:</strong></em><li>Added a set of cute bunny emojis, created by <a href=\"https://volpeon.ink/emojis/bunhd/\">Volpeon</a></li><li>Submitted an application to the <a href=\"https://webmasterwebring.netlify.app/\">Webmaster Webring!</a> Acceptance pending, adding the widget in the meantime</ul><ul class=\"listnopad\"><em><strong>Updated:</strong></em><li>Added the new bunny emojis to the credits page</li><li>Also updated a couple miscellaneous things on there to reflect my current setup</li></ul><ul class=\"listnopad\"><em><strong>Fixed:</strong></em><li>Nothing! (yay!)</li></ul>",
+        "color": "green",
+        "caldate": "30 November 2026",
+        "newest": true
+    },
+    {
         "title": "Talking about my October travels",
         "date": "2026-11-28T17:57:00-07:00",
         "link": "https://lunarlily.neocities.org/journal/posts/2026-11-28",
@@ -8,7 +19,7 @@
         "fulldesc": "<p></p><ul class=\"listnopad\"><em><strong>New:</strong></em><li>Talking about the trip I went on in October :]</li><li>New thing of the week</li></ul><ul class=\"listnopad\"><em><strong>Updated:</strong></em><li>Nothing this time!</li></ul><ul class=\"listnopad\"><em><strong>Fixed:</strong></em><li>Nothing! (yay!)</li></ul>",
         "color": "green",
         "caldate": "28 November 2026",
-        "newest": true
+        "newest": false
     },
     {
         "title": "/now page updated",
