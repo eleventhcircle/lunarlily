@@ -241,6 +241,11 @@ img {
     width: 80%;
 }
 
+/* for exceptions where I need an img to take up the full space of whatever container it's in */
+.imgfull {
+    width: 100%;
+}
+
 /* styling for images floated left or right (i.e. when showing book covers) */
 .imgleft {
     float: left;

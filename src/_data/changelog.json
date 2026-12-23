@@ -1,14 +1,25 @@
 [
     {
+        "title": "The final journal for 2026 (probably)",
+        "date": "2026-12-22T21:22:00-07:00",
+        "link": "https://lunarlily.neocities.org/journal/posts/2026-12-22",
+        "id": "https://lunarlily.neocities.org/feed/261222/",
+        "summary": "<p>'Tis the season for reflection and such. Though mostly it's been the season for playing video games in bed.</p>",
+        "fulldesc": "<p>They've been beating me with hammers a bit more aggressively than usual this month so I don't think I'll get my current Big Website Project done before the new year hits, but that's OK. Deadlines aren't real here, we're chillin'.</p><ul class=\"listnopad\"><em><strong>New:</strong></em><li>New entry in the journal, yapping about a bunch of things I liked this year</li><li>New Thing of the Week (that I really should call Thing of the Month huh...)</li></ul><ul class=\"listnopad\"><em><strong>Updated:</strong></em><li>Nothing this time!</li></ul><ul class=\"listnopad\"><em><strong>Fixed:</strong></em><li>Nothing! (yay!)</li></ul>",
+        "color": "blue",
+        "caldate": "22 December 2026",
+        "newest": true
+    },
+    {
         "title": "Get bunnied <span aria-hidden=\"true\" class=\"emoji-span\" role=\"image\"><img src=\"/graphics/emoji/bunhd_bun.png\" alt=\"emoji: bunhd_bun\" class=\"emoji-img\"></span>",
         "date": "2026-11-30T18:00:00-07:00",
         "link": "https://lunarlily.neocities.org/",
         "id": "https://lunarlily.neocities.org/feed/261130/",
         "summary": "<p>Sneaking in a last-minute update for November! lunarlily now with 200% more bunny <span aria-hidden=\"true\" class=\"emoji-span\" role=\"image\"><img src=\"/graphics/emoji/bunhd_happy_hop.png\" alt=\"emoji: bunhd_happy_hop\" class=\"emoji-img\"></span></p>",
-        "fulldesc": "<p></p><ul class=\"listnopad\"><em><strong>New:</strong></em><li>Added a set of cute bunny emojis, created by <a href=\"https://volpeon.ink/emojis/bunhd/\">Volpeon</a></li><li>Submitted an application to the <a href=\"https://webmasterwebring.netlify.app/\">Webmaster Webring!</a> Acceptance pending, adding the widget in the meantime</ul><ul class=\"listnopad\"><em><strong>Updated:</strong></em><li>Added the new bunny emojis to the credits page</li><li>Also updated a couple miscellaneous things on there to reflect my current setup</li></ul><ul class=\"listnopad\"><em><strong>Fixed:</strong></em><li>Nothing! (yay!)</li></ul>",
+        "fulldesc": "<p></p><ul class=\"listnopad\"><em><strong>New:</strong></em><li>Added a set of cute bunny emojis, created by <a href=\"https://volpeon.ink/emojis/bunhd/\">Volpeon</a></li><li>Submitted an application to the <a href=\"https://webmasterwebring.netlify.app/\">Webmaster Webring!</a> Acceptance pending, adding the widget in the meantime</li></ul><ul class=\"listnopad\"><em><strong>Updated:</strong></em><li>Added the new bunny emojis to the credits page</li><li>Also updated a couple miscellaneous things on there to reflect my current setup</li></ul><ul class=\"listnopad\"><em><strong>Fixed:</strong></em><li>Nothing! (yay!)</li></ul>",
         "color": "green",
         "caldate": "30 November 2026",
-        "newest": true
+        "newest": false
     },
     {
         "title": "Talking about my October travels",
