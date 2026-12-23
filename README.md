@@ -12,6 +12,7 @@ At some point I might remove this copy of the changelog and just link to the act
 
 ### 2026  
 
+- **22 December 2026:** The last journal update for the year! We made it!
 - **28 November 2026:** A new journal entry, yapping about my October travels!
 - **30 September 2026:** Updated the /now page and posted a new TOTW
 - **21 August 2026:** A new journal entry and new TOTW. Happy not-first birthday to me!
